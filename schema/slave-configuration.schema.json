@@ -1,6 +1,6 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema",
-    "$id": "https://raw.githubusercontent.com/STECHOQ/etherlab-nodejs/main/slaves.sample.json",
+    "$id": "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json",
 	"type": "array",
 	"title": "SlavesConfiguration",
 	"description": "All attached slaves must be defined in here.",
