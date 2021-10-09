@@ -7,13 +7,13 @@
 
 **Note:** Some fields can accept integer as number, in decimal form, or as string, in hexadecimal form. As hexadecimal string, the field must be prefixed with **0x**
 
-## Top-level Schemas
+### Top-level Schemas
 
 *   [SlavesConfiguration](./slave-configuration "All attached slaves must be defined in here") – `https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json`
 
-## Other Schemas
+### Other Schemas
 
-### Objects
+#### Objects
 
 *   [PDOEntry](./slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry) – `https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items`
 
@@ -25,7 +25,7 @@
 
 *   [startupParameters](./slave-configuration-slave-properties-parameters-startupparameters) – `https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items`
 
-### Arrays
+#### Arrays
 
 *   [parameters](./slave-configuration-slave-properties-parameters "List of Startup Parameters to be set before running ethercat instance") – `https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters`
 
@@ -35,6 +35,6 @@
 
 *   [syncs](./slave-configuration-slave-properties-syncs "SM configurtion") – `https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs`
 
-## Version Note
+### Version Note
 
 The schemas linked above follow the JSON Schema Spec version: `http://json-schema.org/draft-07/schema`
