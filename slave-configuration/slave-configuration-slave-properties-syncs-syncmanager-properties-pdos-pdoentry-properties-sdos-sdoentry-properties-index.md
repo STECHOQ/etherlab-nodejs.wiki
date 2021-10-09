@@ -12,7 +12,7 @@ SDO CoE index to be mapped to PDO (in integer or hexadecimal string).
 
 ## index Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index))
 
 ## index Constraints
 

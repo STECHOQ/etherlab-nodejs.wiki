@@ -12,4 +12,4 @@ SM configurtion. Omit this field if the slave is a bus coupler, such as EK1100
 
 ## syncs Type
 
-`object[]` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager.md))
+`object[]` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager))

@@ -12,7 +12,7 @@ PDO CoE index (in integer or hexadecimal string).
 
 ## index Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-index.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-index))
 
 ## index Constraints
 

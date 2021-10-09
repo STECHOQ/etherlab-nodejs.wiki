@@ -12,7 +12,7 @@ Size in bit (in integer or hexadecimal string).
 
 ## size Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-size.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-size))
 
 ## size Constraints
 

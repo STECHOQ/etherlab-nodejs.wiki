@@ -12,4 +12,4 @@ List of Startup Parameters to be set before running ethercat instance.
 
 ## parameters Type
 
-`object[]` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters.md))
+`object[]` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters))

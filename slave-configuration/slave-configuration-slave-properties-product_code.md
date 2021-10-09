@@ -12,7 +12,7 @@ Slave's product code (in integer or hexadecimal string).
 
 ## product_code Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-product_code.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-product_code))
 
 ## product_code Constraints
 

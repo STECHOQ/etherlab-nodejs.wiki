@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 ## items Type
 
-`object` ([Slave](slave-configuration-slave.md))
+`object` ([Slave](slave-configuration-slave))
 
 ## items Examples
 
@@ -67,12 +67,12 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 | Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                         |
 | :---------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [alias](#alias)               | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-alias.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/alias")               |
-| [position](#position)         | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-position.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/position")         |
-| [vendor_id](#vendor_id)       | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-vendor_id.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/vendor_id")       |
-| [product_code](#product_code) | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-product_code.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/product_code") |
-| [syncs](#syncs)               | `array`  | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs")               |
-| [parameters](#parameters)     | `array`  | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters")     |
+| [alias](#alias)               | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-alias "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/alias")               |
+| [position](#position)         | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-position "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/position")         |
+| [vendor_id](#vendor_id)       | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-vendor_id "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/vendor_id")       |
+| [product_code](#product_code) | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-product_code "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/product_code") |
+| [syncs](#syncs)               | `array`  | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs")               |
+| [parameters](#parameters)     | `array`  | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters")     |
 
 ## alias
 
@@ -82,15 +82,15 @@ Slave's alias number (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-alias.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-alias))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-alias.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/alias")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-alias "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/alias")
 
 ### alias Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-alias.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-alias))
 
 ### alias Constraints
 
@@ -116,15 +116,15 @@ Slave's position relative to master (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-position.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-position))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-position.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/position")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-position "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/position")
 
 ### position Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-position.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-position))
 
 ### position Constraints
 
@@ -154,15 +154,15 @@ Slave's vendor id (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-vendor_id.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-vendor_id))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-vendor_id.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/vendor_id")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-vendor_id "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/vendor_id")
 
 ### vendor_id Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-vendor_id.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-vendor_id))
 
 ### vendor_id Constraints
 
@@ -192,15 +192,15 @@ Slave's product code (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-product_code.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-product_code))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-product_code.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/product_code")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-product_code "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/product_code")
 
 ### product_code Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-product_code.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-product_code))
 
 ### product_code Constraints
 
@@ -230,15 +230,15 @@ SM configurtion. Omit this field if the slave is a bus coupler, such as EK1100
 
 *   is optional
 
-*   Type: `object[]` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager.md))
+*   Type: `object[]` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs")
 
 ### syncs Type
 
-`object[]` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager.md))
+`object[]` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager))
 
 ## parameters
 
@@ -248,12 +248,12 @@ List of Startup Parameters to be set before running ethercat instance.
 
 *   is optional
 
-*   Type: `object[]` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters.md))
+*   Type: `object[]` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters")
 
 ### parameters Type
 
-`object[]` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters.md))
+`object[]` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters))

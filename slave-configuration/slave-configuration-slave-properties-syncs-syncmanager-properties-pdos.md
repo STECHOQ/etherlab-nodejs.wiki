@@ -12,4 +12,4 @@ PDO entries.
 
 ## pdos Type
 
-`object[]` ([PDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry.md))
+`object[]` ([PDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry))

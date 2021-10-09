@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 ## items Type
 
-`object` ([SDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry.md))
+`object` ([SDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry))
 
 ## items Examples
 
@@ -31,12 +31,12 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 | Property                        | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                                                                                                |
 | :------------------------------ | :-------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [index](#index)                 | Multiple  | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/index")                 |
-| [subindex](#subindex)           | Multiple  | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/subindex")           |
-| [size](#size)                   | Multiple  | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/size")                   |
-| [add_to_domain](#add_to_domain) | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-add_to_domain.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/add_to_domain") |
-| [swap_endian](#swap_endian)     | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-swap_endian.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/swap_endian")     |
-| [signed](#signed)               | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-signed.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/signed")               |
+| [index](#index)                 | Multiple  | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/index")                 |
+| [subindex](#subindex)           | Multiple  | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/subindex")           |
+| [size](#size)                   | Multiple  | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/size")                   |
+| [add_to_domain](#add_to_domain) | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-add_to_domain "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/add_to_domain") |
+| [swap_endian](#swap_endian)     | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-swap_endian "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/swap_endian")     |
+| [signed](#signed)               | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-signed "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/signed")               |
 
 ## index
 
@@ -46,15 +46,15 @@ SDO CoE index to be mapped to PDO (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/index")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/index")
 
 ### index Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-index))
 
 ### index Constraints
 
@@ -74,15 +74,15 @@ SDO CoE subindex to be mapped to PDO (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/subindex")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/subindex")
 
 ### subindex Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex))
 
 ### subindex Constraints
 
@@ -102,15 +102,15 @@ Size in bit (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/size")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/size")
 
 ### size Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size))
 
 ### size Constraints
 
@@ -134,7 +134,7 @@ Add to Domain or not.
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-add_to_domain.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/add_to_domain")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-add_to_domain "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/add_to_domain")
 
 ### add_to_domain Type
 
@@ -152,7 +152,7 @@ Swap Endianness of this index.
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-swap_endian.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/swap_endian")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-swap_endian "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/swap_endian")
 
 ### swap_endian Type
 
@@ -170,7 +170,7 @@ This index is signed or unsigned integer.
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-signed.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/signed")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-signed "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos/items/properties/entries/items/properties/signed")
 
 ### signed Type
 

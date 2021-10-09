@@ -12,7 +12,7 @@ Slave's vendor id (in integer or hexadecimal string).
 
 ## vendor_id Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-vendor_id.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-vendor_id))
 
 ## vendor_id Constraints
 

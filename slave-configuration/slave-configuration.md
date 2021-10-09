@@ -12,4 +12,4 @@ All attached slaves must be defined in here.
 
 ## SlavesConfiguration Type
 
-`object[]` ([Slave](slave-configuration-slave.md))
+`object[]` ([Slave](slave-configuration-slave))

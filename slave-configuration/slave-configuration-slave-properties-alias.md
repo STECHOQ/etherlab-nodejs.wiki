@@ -12,7 +12,7 @@ Slave's alias number (in integer or hexadecimal string).
 
 ## alias Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-alias.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-alias))
 
 ## alias Constraints
 

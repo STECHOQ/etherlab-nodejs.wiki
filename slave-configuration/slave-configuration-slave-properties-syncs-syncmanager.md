@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 ## items Type
 
-`object` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager.md))
+`object` ([SyncManager](slave-configuration-slave-properties-syncs-syncmanager))
 
 ## items Examples
 
@@ -41,9 +41,9 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 | Property                              | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                     |
 | :------------------------------------ | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [index](#index)                       | `integer` | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-index.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/index")                       |
-| [watchdog_enabled](#watchdog_enabled) | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-watchdog_enabled.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/watchdog_enabled") |
-| [pdos](#pdos)                         | `array`   | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos")                         |
+| [index](#index)                       | `integer` | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-index "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/index")                       |
+| [watchdog_enabled](#watchdog_enabled) | `boolean` | Optional | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-watchdog_enabled "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/watchdog_enabled") |
+| [pdos](#pdos)                         | `array`   | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos")                         |
 
 ## index
 
@@ -57,7 +57,7 @@ Sync Manager index
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-index.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/index")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-index "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/index")
 
 ### index Type
 
@@ -75,7 +75,7 @@ Watchdog status. If omitted, then it would be treated as false.
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-watchdog_enabled.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/watchdog_enabled")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-watchdog_enabled "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/watchdog_enabled")
 
 ### watchdog_enabled Type
 
@@ -89,12 +89,12 @@ PDO entries.
 
 *   is required
 
-*   Type: `object[]` ([PDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry.md))
+*   Type: `object[]` ([PDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/syncs/items/properties/pdos")
 
 ### pdos Type
 
-`object[]` ([PDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry.md))
+`object[]` ([PDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry))

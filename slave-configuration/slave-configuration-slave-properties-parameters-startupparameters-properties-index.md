@@ -12,7 +12,7 @@ Startup Parameter's CoE index (in integer or hexadecimal string).
 
 ## index Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-index.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-index))
 
 ## index Constraints
 

@@ -12,7 +12,7 @@ Startup Parameter's CoE subindex (in integer or hexadecimal string).
 
 ## subindex Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex))
 
 ## subindex Constraints
 

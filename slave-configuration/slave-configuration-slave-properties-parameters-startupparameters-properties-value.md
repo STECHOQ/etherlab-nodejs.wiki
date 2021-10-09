@@ -12,7 +12,7 @@ Startup Parameter's value to be set (in integer or hexadecimal string).
 
 ## value Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-value.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-value))
 
 ## value Constraints
 

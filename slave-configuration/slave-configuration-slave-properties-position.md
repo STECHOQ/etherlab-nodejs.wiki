@@ -12,7 +12,7 @@ Slave's position relative to master (in integer or hexadecimal string).
 
 ## position Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-position.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-position))
 
 ## position Constraints
 

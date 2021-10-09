@@ -12,4 +12,4 @@ Map PDO from SDO entries.
 
 ## entries Type
 
-`object[]` ([SDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry.md))
+`object[]` ([SDOEntry](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry))

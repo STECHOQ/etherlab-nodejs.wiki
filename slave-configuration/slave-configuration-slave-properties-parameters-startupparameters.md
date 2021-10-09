@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 ## items Type
 
-`object` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters.md))
+`object` ([startupParameters](slave-configuration-slave-properties-parameters-startupparameters))
 
 ## items Examples
 
@@ -29,10 +29,10 @@ https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-conf
 
 | Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                     |
 | :-------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [index](#index)       | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-index.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/index")       |
-| [subindex](#subindex) | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/subindex") |
-| [size](#size)         | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-size.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/size")         |
-| [value](#value)       | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-value.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/value")       |
+| [index](#index)       | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-index "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/index")       |
+| [subindex](#subindex) | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/subindex") |
+| [size](#size)         | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-size "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/size")         |
+| [value](#value)       | Multiple | Required | cannot be null | [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-value "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/value")       |
 
 ## index
 
@@ -42,15 +42,15 @@ Startup Parameter's CoE index (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-index.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-index))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-index.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/index")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-index "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/index")
 
 ### index Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-index.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-index))
 
 ### index Constraints
 
@@ -70,15 +70,15 @@ Startup Parameter's CoE subindex (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/subindex")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/subindex")
 
 ### subindex Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-subindex))
 
 ### subindex Constraints
 
@@ -98,15 +98,15 @@ Size in bit (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-size.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-size))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-size.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/size")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-size "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/size")
 
 ### size Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-size.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-size))
 
 ### size Constraints
 
@@ -126,15 +126,15 @@ Startup Parameter's value to be set (in integer or hexadecimal string).
 
 *   is required
 
-*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-value.md))
+*   Type: any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-value))
 
 *   cannot be null
 
-*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-value.md "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/value")
+*   defined in: [SlavesConfiguration](slave-configuration-slave-properties-parameters-startupparameters-properties-value "https://raw.githubusercontent.com/wiki/STECHOQ/etherlab-nodejs/schema/slave-configuration.schema.json#/items/properties/parameters/items/properties/value")
 
 ### value Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-value.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-parameters-startupparameters-properties-value))
 
 ### value Constraints
 

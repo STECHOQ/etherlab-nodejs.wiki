@@ -12,7 +12,7 @@ Size in bit (in integer or hexadecimal string).
 
 ## size Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-size))
 
 ## size Constraints
 

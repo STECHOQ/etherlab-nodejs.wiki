@@ -12,7 +12,7 @@ SDO CoE subindex to be mapped to PDO (in integer or hexadecimal string).
 
 ## subindex Type
 
-any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex.md))
+any of the folllowing: `integer` or `string` ([Details](slave-configuration-slave-properties-syncs-syncmanager-properties-pdos-pdoentry-properties-sdos-sdoentry-properties-subindex))
 
 ## subindex Constraints
 
