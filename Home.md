@@ -3,6 +3,9 @@
 ## Methods
 - [List of Methods](./Methods)
 
+## Creating slaves.json configuration
+- [How to translate ethercat cstruct to slaves.json](./create-slaves-json)
+
 ## JSON Structure for Slaves Configuration
 
 **Note:** Some fields can accept integer as number, in decimal form, or as string, in hexadecimal form. As hexadecimal string, the field must be prefixed with **0x**
